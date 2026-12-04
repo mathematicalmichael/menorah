@@ -1,20 +1,20 @@
 #!/bin/sh
 # menorah installer: https://github.com/mathematicalmichael/menorah
 #
-#   curl -fsSL https://mathematicalmichael.github.io/menorah/install.sh | bash
+#   curl -fsSL https://menorah.math.computer/install.sh | bash
 #
 # Puts one small program, `menorah`, into ~/.local/bin. No sudo, nothing else is touched.
 # Run it again any time to update; it does nothing if you already have the newest version.
 #
-#   a specific version:   curl -fsSL https://mathematicalmichael.github.io/menorah/install.sh | bash -s -- --version 20261204-rc0
-#   another folder:       curl -fsSL https://mathematicalmichael.github.io/menorah/install.sh | bash -s -- --dir /usr/local/bin
+#   a specific version:   curl -fsSL https://menorah.math.computer/install.sh | bash -s -- --version 20261204-rc0
+#   another folder:       curl -fsSL https://menorah.math.computer/install.sh | bash -s -- --dir /usr/local/bin
 #   remove it:            rm ~/.local/bin/menorah
 #
 # The same as environment variables: MENORAH_VERSION, MENORAH_INSTALL_DIR.
 
 set -eu
 
-BASE_URL="${MENORAH_BASE_URL:-https://mathematicalmichael.github.io/menorah}"
+BASE_URL="${MENORAH_BASE_URL:-https://menorah.math.computer}"
 
 if [ -t 1 ] && [ -z "${NO_COLOR:-}" ]; then
     B=$(printf '\033[1m') D=$(printf '\033[2m') R=$(printf '\033[31m') G=$(printf '\033[32m') N=$(printf '\033[0m')
