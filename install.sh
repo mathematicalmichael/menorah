@@ -234,10 +234,10 @@ finish() {
     say ""
     say "Keys: ${B}q${N} quit, ${B}h${N} help, ${B}e${N} spin, arrows turn it. Options: menorah --help"
     if [ "$os" = macos ]; then
-        say "${D}Tip: it looks best in Ghostty or iTerm2; Apple's Terminal shows fewer colours.${N}"
+        say "${D}Tip: it looks best in Ghostty or iTerm2; Apple's Terminal shows fewer colors.${N}"
     else
         say "${D}Tip: it looks best in a modern terminal window, as large as you like (GNOME Terminal,${N}"
-        say "${D}Konsole, kitty, Ghostty ...). It also runs over SSH and on the bare console, with fewer colours.${N}"
+        say "${D}Konsole, kitty, Ghostty ...). It also runs over SSH and on the bare console, with fewer colors.${N}"
     fi
 }
 

@@ -87,7 +87,8 @@
 <!-- /art -->
 
 <h1>menorah</h1>
-<p>A candlelit Hanukkah menorah for your terminal. It follows the Hebrew calendar and lights one more
+<p><i>An interactive artwork by</i> <a href="https://mpilosov.com">mathematicalmichael</a></p>
+<p>A candlelit Hanukkah menorah for your terminal, inspired by my grandfather's. It follows the Hebrew calendar and lights one more
 candle each night at sunset.</p>
 
 <div class="cmd"><code id="cmd">curl -fsSL https://menorah.math.computer/install.sh | bash</code><button type="button" id="copy">Copy</button></div>
@@ -96,11 +97,13 @@ nothing else is touched. Run the same command again to update. <a href="install.
 
 <h2>Then</h2>
 <p>Type <code>menorah</code>. Press <code>q</code> to quit, <code>h</code> for the keys, <code>e</code> to make it turn.</p>
+<p>The arrow keys turn and tilt it, <code>z</code> and <code>x</code> zoom in and out, and <code>m</code> switches the
+drawing style (plain characters, colored, blocks).</p>
 <ul>
   <li><b>macOS</b> (Apple silicon, M1 and later)<b>:</b> it looks best in <a href="https://ghostty.org">Ghostty</a> or <a href="https://iterm2.com">iTerm2</a>;
-    Apple's Terminal works, with fewer colours.</li>
+    Apple's Terminal works, with fewer colors.</li>
   <li><b>Linux:</b> any modern terminal window, as large as you like. It also runs over SSH, on the bare console
-    and on a Raspberry Pi (even a Zero), with fewer colours.</li>
+    and on a Raspberry Pi (even a Zero), with fewer colors.</li>
   <li><b>Windows:</b> inside <a href="https://learn.microsoft.com/windows/wsl/install">WSL</a>.</li>
 </ul>
 
@@ -109,10 +112,11 @@ nothing else is touched. Run the same command again to update. <a href="install.
   <li>Sunset where you are: <code>menorah -o lat=40.7 -o lon=-74.0</code></li>
   <li>All eight candles tonight: <code>menorah -o night=8</code></li>
   <li>Every option: <code>menorah --help</code> and <code>menorah --list</code></li>
-  <li>A specific version: <code>curl -fsSL https://menorah.math.computer/install.sh | bash -s -- --version 20261204-rc0</code></li>
+  <li>A specific version: <code>curl -fsSL https://menorah.math.computer/install.sh | bash -s -- --version 20261204</code></li>
   <li>Remove it: <code>rm ~/.local/bin/menorah</code></li>
 </ul>
 <p class="dim" id="ver" hidden></p>
+<p class="dim"><small>&copy; 2026 Michael Pilosov. All rights reserved.</small></p>
 
 <script>
   (function () {
